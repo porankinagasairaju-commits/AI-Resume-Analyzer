@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - AI Career Mentor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="hero-banner">
+        <nav class="main-nav">
+            <div class="logo"><a href="index.html" style="color: white; text-decoration: none;">AI Career Mentor</a></div>
+            <div class="nav-links">
+                <a href="index.html" class="btn-secondary" style="text-decoration: underline; color: #fff;">Home</a>
+                <a href="about.html" class="btn-secondary">About</a>
+                <a href="login.html" class="btn-secondary">Login</a>
+                <a href="login.html" class="btn-primary">Get Started</a>
+            </div>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Supercharge Your Career with Artificial Intelligence</h1>
+            <p>Upload your resume for real-time optimization grading, actionable development matrices, and automated job matching.</p>
+            <div class="cta-group">
+                <a href="login.html" class="btn-xl">Analyze Your Resume Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="interactive-preview-section">
+        <div class="preview-header">
+            <h2>See the AI Simulator In Action</h2>
+            <p>Select a career track below to preview how our neural scoring matrix evaluates formatting patterns and critical keywords.</p>
+        </div>
+
+        <div class="preview-tabs">
+            <button class="tab-btn active" onclick="switchPreview('tech')">Software Engineering</button>
+            <button class="tab-btn" onclick="switchPreview('data')">Data Science</button>
+            <button class="tab-btn" onclick="switchPreview('marketing')">Digital Marketing</button>
+        </div>
+
+        <div class="showcase-display-box" id="showcaseBox">
+            <div class="showcase-metric">
+                <div class="mini-circle">88%</div>
+                <h4>ATS Compliance Score</h4>
+            </div>
+            <div class="showcase-details">
+                <h4>AI Insights Extract:</h4>
+                <p id="previewText">✨ Identified strong technical matrix foundations in JavaScript and AWS Systems. Recommended modification: Swap out 3 passive project summaries with data-backed engineering achievements to push past the 90% optimization boundary.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="features-grid">
+        <div class="feature-card">
+            <h3>AI Resume Parsing</h3>
+            <p>Instant structural feedback aligned against applicant tracking platforms (ATS).</p>
+        </div>
+        <div class="feature-card">
+            <h3>Skill Gap Matrices</h3>
+            <p>Discover precisely what certifications or technical stacks your resume lacks.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Automated Matching</h3>
+            <p>Direct live pipeline syncing your evaluated profile data with compatible job openings.</p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
